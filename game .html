@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ace Racer Style</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0f172a;
+      color: white;
+    }
+    .hero {
+      background: url('https://r.res.easebar.com/pic/20230317/7cbbfb21-d47e-4adf-bd5b-bf0c45582670.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Ace Racer</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Cars</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+        <li class="nav-item"><a class="btn btn-primary ms-2" href="#">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center">
+  <div class="overlay">
+    <h1 class="display-4">Speed Beyond Limits</h1>
+    <p>Experience the ultimate racing game</p>
+    <button class="btn btn-danger">Play Now</button>
+  </div>
+</section>
+
+<!-- Cars Section -->
+<div class="container py-5">
+  <h2 class="text-center mb-4">Featured Cars</h2>
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-white">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNRUz24yrMC-CqQ4ADzGb-2s7QBQERNzWrl9gHbpFb&s" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Speedster X</h5>
+          <p>High acceleration and boost power.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-white">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkdb1p0gnbjKgLuaGhmMCUmcnoL73yYoM6mXH6KEvK&s" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Nitro Beast</h5>
+          <p>Special nitro boost ability.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-white">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfMyj3SrhUf0t4-eV_GJ4TKQaDO01F_ZLi4Q&s" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Phantom Racer</h5>
+          <p>Invisible speed skill.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-center p-3">
+  <p>© 2026 Racing UI Demo</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
